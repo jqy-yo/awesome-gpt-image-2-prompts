@@ -54,6 +54,25 @@ const ossRows = (await Promise.all((await readdir(ossDir)).filter(name => name.e
 const ossFeaturedSlugs = ["dramatic-japanese-butadon-food-poster", "banana-robot-toy-product-shot", "retro-footage-of-japanese-suburb", "future-software-engineers-in-2050", "wuxia-mmorpg-gameplay-screenshot", "anime-girl-in-spring-tatami-room"];
 const ossFeatured = ossFeaturedSlugs.map(slug => ossRows.find(row => row.slug === slug));
 if (ossFeatured.some(row => !row)) throw new Error("Featured open-source prompt missing from data/open-source");
+// Popular prompts, shown in full in every README: the open-source templates real visitors opened most on the website
+// in the 60 days to 2026-11-30 (sessions that came from another site, viewed 2+ pages or interacted), a few per
+// category, text-only (no reference photo needed), leaving out characters from other people's IP, children and
+// suggestive outfits, with the broadest subjects first.
+const POPULAR_SLUGS = [
+  "miniature-3d-travel-poster-diorama", "bento-shop-handwritten-sign-portrait", "marine-soldier-pov-action-shot", "handwritten-student-study-notes",
+  "double-exposure-ink-character-poster", "anime-mecha-battle-attack-cut-in", "dewy-glass-skin-chamomile-portrait", "kawaii-toy-brick-moon-diorama",
+  "museum-artifact-breakdown-infographic", "moe-anime-character-pose-template", "resort-wear-jumpsuit-fashion-poster", "glowing-paper-origami-pop-up-book",
+  "five-headed-candy-couture-surreal-doll", "historical-double-exposure-battle-poster", "wet-track-formula-racing-action", "chinese-mobile-e-commerce-app-interface",
+  "smug-anime-girl-making-peace-sign", "workbench-banner-with-motivational-slogan", "tiny-travelers-sheltering-under-everyday-object", "skincare-product-flat-lay-with-splash",
+  "pixel-art-rpg-item-grid", "digital-creator-mirror-selfie-collage-poster", "grim-dark-fantasy-cliffside-outpost", "japanese-mystery-game-website-ui-mockup",
+  "anime-girl-on-garden-bench", "trio-of-expressive-floral-chickens", "fantasy-game-character-skill-concept-art", "warrior-woman-on-burning-battlefield",
+  "ai-vibe-coding-history-infographic", "luxury-vitamin-c-serum-product-shoot",
+];
+const popular = POPULAR_SLUGS.map(slug => ossRows.find(row => row.slug === slug));
+if (popular.some(row => !row)) throw new Error("Popular prompt missing from data/open-source");
+// model_hint ids to display names, longest prefix first.
+const MODEL_LABELS = [["gpt-image-2-6", "GPT Image 2.6"], ["gpt-image-2-5", "GPT Image 2.5"], ["gpt-image-2", "GPT Image 2"], ["nanobananapro", "Nano Banana Pro"], ["nanobanana2", "Nano Banana 2"], ["nanobanana", "Nano Banana"], ["seedream-5", "Seedream 5.0"], ["seedream-4-5", "Seedream 4.5"], ["seedream", "Seedream"], ["z-image", "Z-Image"]];
+const modelLabel = hint => MODEL_LABELS.find(([prefix]) => String(hint ?? "").startsWith(prefix))?.[1] ?? hint;
 const collectionName = value => new URL(value).pathname.slice(1);
 // Collections whose owner asked not to be named outside LICENSES/ have source_collection = "LICENSES/NOTICE.md".
 const namedCollection = value => /^https:\/\//.test(value ?? "");
@@ -90,6 +109,17 @@ const CATEGORY_NAMES = {
   "anime-manga": ["Anime & Manga", "动漫", "アニメ・マンガ", "एनीमे और मांगा", "অ্যানিমে ও মাঙ্গা", "Anime & Manga", "애니메·만화", "Anime & Manga"],
   "concept-art": ["Concept Art", "概念艺术", "コンセプトアート", "कॉन्सेप्ट आर्ट", "কনসেপ্ট আর্ট", "Concept Art", "콘셉트 아트", "Concept art"],
   other: ["Other", "其他", "その他", "अन्य", "অন্যান্য", "Sonstiges", "기타", "Khác"],
+};
+// README additions: a website comparison, contents and the popular prompts, per README language.
+const EXTRA_TEXT = {
+  en: { whyTitle: "Why open it on the website", whyHead: ["", "This README", "gptimagehub.com"], whyRows: [["Search and filters", "Ctrl+F only", "Full-text search, categories and tags"], ["Templates", "{n} with previews", "The whole library of {site}"], ["Languages", "Prompts in English, Japanese and Chinese", "18 languages"], ["Generate", "Copy the prompt", "Run it with GPT Image 2, Nano Banana, Seedream and more"]], toc: "Contents", popular: "Popular prompts", popularNote: k => `The ${k} templates real visitors opened most on GPT Image Hub in the last 60 days, with the complete prompt. Copy it into ChatGPT, Gemini or any image model, or run it on the website.`, category: "Category", model: "Suggested model", license: "License", tryIt: "Try this prompt on GPT Image Hub" },
+  "zh-CN": { whyTitle: "为什么去官网看", whyHead: ["", "本 README", "gptimagehub.com"], whyRows: [["搜索和筛选", "只能 Ctrl+F", "全文搜索、分类和标签"], ["模板数量", "{n} 个带预览", "完整的 {site} 个模板库"], ["语言", "英文、日文、中文提示词", "18 种语言"], ["生成", "复制提示词", "直接用 GPT Image 2、Nano Banana、Seedream 等模型生成"]], toc: "目录", popular: "热门提示词", popularNote: k => `过去 60 天 GPT Image Hub 真实访客打开最多的 ${k} 个模板，附完整提示词。可以复制到 ChatGPT、Gemini 或任何图像模型，也可以在官网直接生成。`, category: "分类", model: "推荐模型", license: "许可", tryIt: "在 GPT Image Hub 上试试这个提示词" },
+  ja: { whyTitle: "サイトで見るメリット", whyHead: ["", "この README", "gptimagehub.com"], whyRows: [["検索・絞り込み", "Ctrl+F のみ", "全文検索・カテゴリ・タグ"], ["テンプレート数", "プレビュー付き {n} 件", "{site} 件のライブラリ全体"], ["言語", "英語・日本語・中国語のプロンプト", "18 言語"], ["生成", "プロンプトをコピー", "GPT Image 2、Nano Banana、Seedream などでそのまま生成"]], toc: "目次", popular: "人気のプロンプト", popularNote: k => `過去 60 日間に GPT Image Hub の実際の訪問者がよく開いた ${k} 件のテンプレートと完全なプロンプトです。ChatGPT や Gemini などの画像モデルに貼り付けるか、サイトでそのまま生成できます。`, category: "カテゴリ", model: "推奨モデル", license: "ライセンス", tryIt: "GPT Image Hub でこのプロンプトを試す" },
+  hi: { whyTitle: "वेबसाइट पर क्यों देखें", whyHead: ["", "यह README", "gptimagehub.com"], whyRows: [["खोज और फ़िल्टर", "सिर्फ़ Ctrl+F", "पूरा टेक्स्ट सर्च, श्रेणियाँ और टैग"], ["टेम्पलेट", "प्रीव्यू के साथ {n}", "{site} टेम्पलेट की पूरी लाइब्रेरी"], ["भाषाएँ", "अंग्रेज़ी, जापानी और चीनी प्रॉम्प्ट", "18 भाषाएँ"], ["जनरेट करें", "प्रॉम्प्ट कॉपी करें", "GPT Image 2, Nano Banana, Seedream और दूसरे मॉडल से सीधे जनरेट करें"]], toc: "विषय-सूची", popular: "लोकप्रिय प्रॉम्प्ट", popularNote: k => `पिछले 60 दिनों में GPT Image Hub पर असली विज़िटर्स ने जो ${k} टेम्पलेट सबसे ज़्यादा खोले, पूरे प्रॉम्प्ट के साथ। इन्हें ChatGPT, Gemini या किसी भी इमेज मॉडल में कॉपी करें, या वेबसाइट पर सीधे चलाएँ।`, category: "श्रेणी", model: "सुझाया गया मॉडल", license: "लाइसेंस", tryIt: "इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ" },
+  bn: { whyTitle: "ওয়েবসাইটে কেন দেখবেন", whyHead: ["", "এই README", "gptimagehub.com"], whyRows: [["সার্চ ও ফিল্টার", "শুধু Ctrl+F", "পূর্ণ টেক্সট সার্চ, ক্যাটাগরি ও ট্যাগ"], ["টেমপ্লেট", "প্রিভিউসহ {n}টি", "{site}টি টেমপ্লেটের পুরো লাইব্রেরি"], ["ভাষা", "ইংরেজি, জাপানি ও চীনা প্রম্পট", "18টি ভাষা"], ["জেনারেট", "প্রম্পট কপি করুন", "GPT Image 2, Nano Banana, Seedream ও অন্যান্য মডেলে সরাসরি জেনারেট করুন"]], toc: "সূচিপত্র", popular: "জনপ্রিয় প্রম্পট", popularNote: k => `গত 60 দিনে GPT Image Hub-এ আসল ভিজিটররা যে ${k}টি টেমপ্লেট সবচেয়ে বেশি খুলেছেন, পুরো প্রম্পটসহ। ChatGPT, Gemini বা যেকোনো ইমেজ মডেলে কপি করুন, অথবা ওয়েবসাইটে সরাসরি চালান।`, category: "ক্যাটাগরি", model: "প্রস্তাবিত মডেল", license: "লাইসেন্স", tryIt: "GPT Image Hub-এ এই প্রম্পটটি চেষ্টা করুন" },
+  de: { whyTitle: "Warum auf der Website ansehen", whyHead: ["", "Dieses README", "gptimagehub.com"], whyRows: [["Suche und Filter", "nur Strg+F", "Volltextsuche, Kategorien und Tags"], ["Vorlagen", "{n} mit Vorschau", "die ganze Bibliothek mit {site} Vorlagen"], ["Sprachen", "Prompts auf Englisch, Japanisch und Chinesisch", "18 Sprachen"], ["Generieren", "Prompt kopieren", "direkt mit GPT Image 2, Nano Banana, Seedream und weiteren Modellen generieren"]], toc: "Inhalt", popular: "Beliebte Prompts", popularNote: k => `Die ${k} Vorlagen, die echte Besucher auf GPT Image Hub in den letzten 60 Tagen am häufigsten geöffnet haben, mit vollständigem Prompt. Kopiere ihn in ChatGPT, Gemini oder ein anderes Bildmodell oder führe ihn direkt auf der Website aus.`, category: "Kategorie", model: "Empfohlenes Modell", license: "Lizenz", tryIt: "Diesen Prompt auf GPT Image Hub ausprobieren" },
+  ko: { whyTitle: "웹사이트에서 보면 좋은 점", whyHead: ["", "이 README", "gptimagehub.com"], whyRows: [["검색과 필터", "Ctrl+F만 가능", "전체 텍스트 검색, 카테고리, 태그"], ["템플릿", "미리보기 포함 {n}개", "{site}개 전체 라이브러리"], ["언어", "영어·일본어·중국어 프롬프트", "18개 언어"], ["생성", "프롬프트 복사", "GPT Image 2, Nano Banana, Seedream 등으로 바로 생성"]], toc: "목차", popular: "인기 프롬프트", popularNote: k => `최근 60일 동안 GPT Image Hub 실제 방문자가 가장 많이 연 템플릿 ${k}개와 전체 프롬프트입니다. ChatGPT, Gemini 등 이미지 모델에 붙여 넣거나 웹사이트에서 바로 생성할 수 있습니다.`, category: "카테고리", model: "추천 모델", license: "라이선스", tryIt: "GPT Image Hub에서 이 프롬프트 사용해 보기" },
+  vi: { whyTitle: "Vì sao nên xem trên website", whyHead: ["", "README này", "gptimagehub.com"], whyRows: [["Tìm kiếm và lọc", "chỉ Ctrl+F", "tìm toàn văn, danh mục và thẻ"], ["Mẫu", "{n} mẫu có ảnh xem trước", "toàn bộ thư viện {site} mẫu"], ["Ngôn ngữ", "prompt tiếng Anh, Nhật và Trung", "18 ngôn ngữ"], ["Tạo ảnh", "sao chép prompt", "tạo ngay bằng GPT Image 2, Nano Banana, Seedream và các mô hình khác"]], toc: "Mục lục", popular: "Prompt phổ biến", popularNote: k => `${k} mẫu được khách truy cập thật mở nhiều nhất trên GPT Image Hub trong 60 ngày qua, kèm prompt đầy đủ. Sao chép vào ChatGPT, Gemini hoặc bất kỳ mô hình tạo ảnh nào, hoặc chạy ngay trên website.`, category: "Danh mục", model: "Mô hình gợi ý", license: "Giấy phép", tryIt: "Dùng thử prompt này trên GPT Image Hub" },
 };
 const TEXT = {
   en: {
@@ -344,23 +374,75 @@ function readme({ code, site }, index) {
       ? `- [${collectionName(collection)}](${collection}) · ${list[0].license} · ${n(list.length)} ${t.recordsWord}`
       : `- ${t.genericCollections} ([NOTICE](LICENSES/NOTICE.md)) · ${list[0].license} · ${n(list.length)} ${t.recordsWord}`).join("\n");
   const switcher = README_LANGUAGES.map(other => other.code === code ? `**${other.name}**` : `[${other.name}](${other.file})`).join(" | ");
+  const x = EXTRA_TEXT[code];
+  const shield = (label, message, color) => `https://img.shields.io/badge/${encodeURIComponent(label).replace(/-/g, "--")}-${encodeURIComponent(message).replace(/-/g, "--")}-${color}`;
+  const badges = [
+    `[![Prompts](${shield("prompts", n(total), "orange")})](${siteUrl("")})`,
+    `[![Languages](${shield("languages", "18", "blue")})](${siteUrl("")})`,
+    `[![License](${shield("license", "MIT / CC BY 4.0", "green")})](#${anchor(t.attribution)})`,
+    "[![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)",
+  ].join(" ");
+  const fill = text => text.replace("{n}", n(total)).replace("{site}", siteTotal ? n(siteTotal) : n(total));
+  const why = [`| ${x.whyHead.join(" | ")} |`, "|---|---|---|", ...x.whyRows.map(row => `| **${row[0]}** | ${fill(row[1])} | ${fill(row[2])} |`)].join("\n");
+  const toc = [x.popular, t.browse, t.data, t.attribution, t.mcp].map(label => `- [${label}](#${anchor(label)})`).join("\n");
+  // The localized prompt where the dataset has one (English, Japanese, Chinese); titles and descriptions per language.
+  const promptFor = entry => (code === "zh-CN" && entry.prompt_text_zh) || (code === "ja" && entry.prompt_text_ja) || entry.prompt_text;
+  const popularBlock = popular.map((entry, i) => {
+    const local = entry.translations?.[code] ?? {};
+    const name = local.title || entry.title;
+    const page = siteUrl(`library/${entry.slug}`);
+    const prompt = promptFor(entry);
+    const fence = prompt.includes("```") ? "~~~~" : "```";
+    const source = namedCollection(entry.source_collection)
+      ? t.basedOn(`<a href="${url(entry.source_collection)}">${html(collectionName(entry.source_collection))}</a>`, html(entry.license))
+      : t.basedOnGeneric(html(entry.license));
+    return `### ${i + 1}. ${name}
+
+<a href="${url(page)}"><img src="${url(entry.cover_image_url)}" width="480" alt="${html(name)}"></a>
+
+${local.description || entry.description}
+
+${fence}text
+${prompt}
+${fence}
+
+**${x.category}:** [${CATEGORY_NAMES[entry.category]?.[index] ?? entry.category}](${siteUrl(`library/category/${entry.category}`)}) · **${x.model}:** ${modelLabel(entry.model_hint)} · <sub>${source}</sub>
+
+**[▶ ${x.tryIt}](${page})**`;
+  }).join("\n\n");
   return `${switcher}
 
-# GPT Image Hub Prompts
+# 🚀 Awesome GPT Image 2 & Nano Banana Prompts
+
+${badges}
 
 ${STATEMENT}
 
 ${t.tagline(n(total), siteTotal ? n(siteTotal) : null)}
 
-[**${t.site}**](${siteUrl("")}) · [**${t.browse}**](#${anchor(t.browse)}) · [**${t.data}**](#${anchor(t.data)}) · [**MCP**](#${anchor(t.mcp)})
+[**${t.site}**](${siteUrl("")}) · [**${x.popular}**](#${anchor(x.popular)}) · [**${t.browse}**](#${anchor(t.browse)}) · [**${t.data}**](#${anchor(t.data)}) · [**MCP**](#${anchor(t.mcp)})
 
 **${t.byModel}:** ${MODEL_PAGES.map(([label, href]) => `[${label}](${href})`).join(" · ")}
+
+## ${x.whyTitle}
+
+${why}
+
+## ${x.toc}
+
+${toc}
 
 ## ${t.featured}
 
 ${featuredGrid}
 
 ${t.featuredNote}
+
+## ${x.popular}
+
+${x.popularNote(popular.length)}
+
+${popularBlock}
 
 ## ${t.browse}
 
