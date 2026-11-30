@@ -83,19 +83,29 @@ GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for
 
 **[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/bento-shop-handwritten-sign-portrait)**
 
-### 3. 海軍兵士の一人称POVアクションショット
+### 3. 夜の駅ホーム 通勤スナップポートレート
 
-<a href="https://www.gptimagehub.com/ja/library/marine-soldier-pov-action-shot"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25371-e0ff6b3705.webp" width="480" alt="海軍兵士の一人称POVアクションショット"></a>
+<a href="https://www.gptimagehub.com/ja/library/night-train-station-commuter-portrait"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25042-7983f7db03.webp" width="480" alt="夜の駅ホーム 通勤スナップポートレート"></a>
 
-アニメキャラクターに対峙する海軍兵士の視点から撮ったリアルなスマホPOV写真を生成。キャラや舞台を変更して楽しめます。
+夜の東京の駅ホームで撮影された、情緒的でシネマティックな35mmスナップ写真を生成します。括弧内の人物や服装、駅の描写を自由に変更可能です。
 
 ```text
-海軍の一般兵士の一人称POV視点からiPhone 16 Proの背面カメラで撮影されたリアルな写真。[その場面]で技を繰り出すONE PIECEの[ナミ]に対峙している。2Dやアニメ調ではなく、実写の現実世界スタイル。ダイナミックな手持ち構図、自然光、リアルなスマートフォンカメラの質感。
+被写体: [毛先を揃えた黒髪ボブにシースルーバングの20代前半の日本人女性。セミマットな美肌、涙袋、繊細なアイライン、落ち着いたブラウンアイシャドウ、マットなローズベージュリップのナチュラルな日本風メイク]。[仕事帰りに家路へ向かう]途中で、前を歩きながらふとカメラを振り返る、凛としつつもかすかに疲労感の漂う表情。
+
+服装: [黒のノースリーブニット、エアリーな黒のフレアスカート、繊細な黒のショルダーバッグ]。
+
+背景: [夜の東京JR風の駅ホーム。緑のラインが入った山手線風の車両、日本語と英語の駅名標、黄色い「出口」案内、電光掲示板、点字ブロック、帰宅中の通勤客]。
+
+照明: ホームの蛍光灯の列、わずかにダークなシネマティックトーン。駅の微かなアンバーと緑色の空気感の中に、彼女の顔をやわらかく照らす光。
+
+構図・カメラ: 縦構図、35mmレンズのスナップショット。腰上から捉え、被写体はわずかに左寄りに配置。顔にシャープなピントを合わせ、背景の通行人や電車は自然なモーションブラーでぼかす。手持ち感のある被写界深度の浅い描写。
+
+質感・スタイル: リアルなエディトリアルポートレート写真、毛穴が見える自然な肌の質感、かすかなフィルムグレイン、静かでエモーショナルな都会の夜の空気感。
 ```
 
-**カテゴリ:** [シネマティック](https://www.gptimagehub.com/ja/library/category/cinematic) · **推奨モデル:** Seedream 5.0 · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
+**カテゴリ:** [ポートレート・写真](https://www.gptimagehub.com/ja/library/category/portrait-photography) · **推奨モデル:** Nano Banana 2 · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
 
-**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/marine-soldier-pov-action-shot)**
+**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/night-train-station-commuter-portrait)**
 
 ### 4. 手書きの学生学習ノート
 
@@ -125,19 +135,27 @@ GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for
 
 **[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/double-exposure-ink-character-poster)**
 
-### 6. スパロボ風必殺技バトルカットイン
+### 6. 東京地下鉄フラッシュ・ファッションエディトリアル
 
-<a href="https://www.gptimagehub.com/ja/library/anime-mecha-battle-attack-cut-in"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-mm-1321-245f2ed7fa.webp" width="480" alt="スパロボ風必殺技バトルカットイン"></a>
+<a href="https://www.gptimagehub.com/ja/library/tokyo-subway-flash-fashion-editorial"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-24923-26b02976ca.webp" width="480" alt="東京地下鉄フラッシュ・ファッションエディトリアル"></a>
 
-技名や戦闘セリフが入ったスーパーロボット大戦風のバトルカットインを生成します。キャラ名や必殺技名、セリフを変更して独自の演出を作成できます。
+混雑する東京の電車内で直射フラッシュを用いて撮影した、緊張感漂うファッション誌の表紙を生成します。ロケーションやドレス、小物を変更してアレンジできます。
 
 ```text
-アニメキャラクター「[Marieshe Fold]」が登場するスーパーロボット大戦風のダイナミックな戦闘カットイン演出シーン。メカアニメの戦闘カットシーンスタイル、迫力あるダイナミックなアングル、エネルギーオーラや火花を纏った劇的なアクションポーズ。画面上に戦闘HUDグラフィックとカットインテキストを表示：必殺技名「[Friday Crash]」、セリフバナー「[Friday is not a holiday]」、キャラクターネームプレート「[Marieshe Fold]」。鮮やかなアニメライティング、力強いセルシェーディング、スピード線。
+過密、熱気、都会的な閉塞感を荒々しい直射フラッシュのパパラッチ・ドキュメンタリースタイルで捉えた、[深夜の混雑した東京の地下鉄車内]を舞台にした縦構図のファッションエディトリアル写真。
+
+被写体: 見知らぬ通勤客の間に押し込められた韓国人ファッションモデル。ドラマチックなネックラインの[深みのあるシャンパンサテンのホルターネックドレス]と[豪華なゴールドジュエリー]を身にまとっている。表情は不安、衝撃、気まずさ、感情的な緊張を漂わせ、濡れた髪の束が顔に張り付き、かすかに開いた唇には艶があり、リアルな肌の質感が際立つ。
+
+周囲: 汗ばんだダークスーツの通勤客が彼女のすぐそばまで密着し、不快な圧迫感を生み出している。
+
+カメラと照明: わずかな手ブレと生々しい臨場感を伴う手持ちスナップショットの構図。強い直射オンカメラフラッシュによるハイライトと深いシャドウ、ざらついた高ISOフィルムグレイン。
+
+環境とスタイル: 車内のステンレス製手すりや窓ガラスのリアルな光の反射。Vogue Japanに着想を得た特大のホットピンクと白の日本語タイポグラフィタイトルが重ねられた、日本のハイエンド・ファッション誌のカバースタイル。
 ```
 
-**カテゴリ:** [ゲーム素材](https://www.gptimagehub.com/ja/library/category/game-asset) · **推奨モデル:** Nano Banana Pro · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
+**カテゴリ:** [ポートレート・写真](https://www.gptimagehub.com/ja/library/category/portrait-photography) · **推奨モデル:** GPT Image 2 · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
 
-**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/anime-mecha-battle-attack-cut-in)**
+**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/tokyo-subway-flash-fashion-editorial)**
 
 ### 7. ツヤ肌とカモミールのビューティーポートレート
 
@@ -490,19 +508,19 @@ SNESやGBA時代のJRPGインベントリアイコンを思わせる、クラシ
 
 **[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/trio-of-expressive-floral-chickens)**
 
-### 27. ファンタジーゲームキャラのスキル設定画
+### 27. ネオン・マルチパネル・ファッションコラージュ
 
-<a href="https://www.gptimagehub.com/ja/library/fantasy-game-character-skill-concept-art"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-15930-f8f3bfb73f.webp" width="480" alt="ファンタジーゲームキャラのスキル設定画"></a>
+<a href="https://www.gptimagehub.com/ja/library/neon-multi-panel-fashion-reel-collage"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-20196-e2bc794f0d.webp" width="480" alt="ネオン・マルチパネル・ファッションコラージュ"></a>
 
-キャラクターのスキルエフェクトや戦闘描写を可視化する設定資料を生成します。キャラ名や魔法・武器演出を変更してカスタマイズできます。
+同一人物が鮮やかなネオン背景と異なるルックで並ぶ、縦型5分割のダイナミックなファッションコラージュを生成します。モデル、衣装、背景色を自由に変更可能です。
 
 ```text
-[虞姫]のゲーム補助設定コンセプトアート。スキルエフェクト：[旋風を巻き起こす剣舞のコントロールスキル、舞い散るヒナゲシの花びらの特殊視覚効果]。複数のアクションポーズ、ダイナミックなVFX展開、ゲームUI設定画面、シネマティックなライティング、スタイライズされたファンタジーゲームのアートスタイル。
+角丸の垂直スタックレイアウトで配置された、[同じ若く美しい女性]の5分割ポートレートコラージュ。各パネルは顔のクローズアップに焦点を当て、それぞれ異なる[衣装とヘアスタイル]を[ネオンの単色背景（ホットピンク、ブライトレッド、ライムグリーン、イエロー、エレクトリックブルー）]の前で披露。エッジの効いたスタジオライティング、強いコントラスト、SNSリール向けのストリートウェア・エディトリアルスタイル。
 ```
 
-**カテゴリ:** [コンセプトアート](https://www.gptimagehub.com/ja/library/category/concept-art) · **推奨モデル:** Seedream 5.0 · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
+**カテゴリ:** [SNS](https://www.gptimagehub.com/ja/library/category/social-media) · **推奨モデル:** GPT Image 2.5 · <sub>オープンソースコレクションに基づく（MIT）。<a href="LICENSES/NOTICE.md">LICENSES</a> を参照</sub>
 
-**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/fantasy-game-character-skill-concept-art)**
+**[▶ GPT Image Hub でこのプロンプトを試す](https://www.gptimagehub.com/ja/library/neon-multi-panel-fashion-reel-collage)**
 
 ### 28. 戦火に佇む女性戦士
 

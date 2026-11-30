@@ -83,19 +83,29 @@ Vertical smartphone photograph of a smiling young adult Japanese woman standing 
 
 **[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/bento-shop-handwritten-sign-portrait)**
 
-### 3. Marine-Soldat POV-Actionfoto
+### 3. Nächtliches Porträt am Bahnhofsbahnsteig
 
-<a href="https://www.gptimagehub.com/de/library/marine-soldier-pov-action-shot"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25371-e0ff6b3705.webp" width="480" alt="Marine-Soldat POV-Actionfoto"></a>
+<a href="https://www.gptimagehub.com/de/library/night-train-station-commuter-portrait"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25042-7983f7db03.webp" width="480" alt="Nächtliches Porträt am Bahnhofsbahnsteig"></a>
 
-Erzeugt ein realistisches Smartphone-POV-Foto aus der Sicht eines Marinesoldaten im Kampf. Passe Charakter und Szene für neue Begegnungen an.
+Erzeugt ein emotionales, filmisches 35mm-Straßenporträt auf einem Tokioter Bahnhof bei Nacht. Aussehen, Kleidung und Bahnhof lassen sich in den Klammern anpassen.
 
 ```text
-A realistic first-person POV photo taken with an iPhone 16 Pro rear camera from the perspective of an ordinary Marine soldier, facing [Nami] from ONE PIECE as she performs a skill in [the scene]. Live-action real-world aesthetic, not 2D or anime style. Dynamic handheld framing, natural lighting, authentic smartphone photography quality.
+Subject: [A young Japanese woman in her early 20s with a blunt black bob and thin see-through bangs, wearing natural Japanese makeup with soft semi-matte skin, delicate tear bags, subtle eyeliner, calm brown eyeshadow, and matte rose-beige lips]. She is walking forward [on the way home after work] while looking back over her shoulder toward the camera with a poised yet slightly tired expression.
+
+Clothing: [Black sleeveless knit top, airy black flared skirt, and a delicate black shoulder bag].
+
+Setting: [A night scene at a Tokyo JR-style train station platform, featuring a Yamanote Line-style train with a green stripe, bilingual Japanese and English station signs, yellow 'Exit' signs, digital arrival boards, yellow tactile paving, and commuters heading home].
+
+Lighting: Rows of overhead fluorescent platform lights with a cinematic dark tone, cast in subtle amber and cool green station hues, softly illuminating her face.
+
+Composition & Camera: Vertical snapshot, 35mm lens, framed from the waist up with the subject slightly left of center. Sharp focus on the face with shallow depth of field, while passing commuters and the train show natural motion blur. Natural handheld perspective.
+
+Style & Texture: Realistic editorial portrait photography, authentic skin texture with visible pores, subtle film grain, emotional and quiet urban night atmosphere.
 ```
 
-**Kategorie:** [Filmisch](https://www.gptimagehub.com/de/library/category/cinematic) · **Empfohlenes Modell:** Seedream 5.0 · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**Kategorie:** [Porträt & Fotografie](https://www.gptimagehub.com/de/library/category/portrait-photography) · **Empfohlenes Modell:** Nano Banana 2 · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/marine-soldier-pov-action-shot)**
+**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/night-train-station-commuter-portrait)**
 
 ### 4. Handschriftliche Lernnotizen
 
@@ -125,19 +135,27 @@ A character promotional key visual poster titled "[Character Name]", in a vertic
 
 **[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/double-exposure-ink-character-poster)**
 
-### 6. Anime-Mecha-Angriffs-Cutscene
+### 6. Tokyo-U-Bahn-Blitzlicht-Mode-Editorial
 
-<a href="https://www.gptimagehub.com/de/library/anime-mecha-battle-attack-cut-in"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-mm-1321-245f2ed7fa.webp" width="480" alt="Anime-Mecha-Angriffs-Cutscene"></a>
+<a href="https://www.gptimagehub.com/de/library/tokyo-subway-flash-fashion-editorial"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-24923-26b02976ca.webp" width="480" alt="Tokyo-U-Bahn-Blitzlicht-Mode-Editorial"></a>
 
-Erstellt eine dynamische Kampf-Zwischensequenz im Super Robot Wars-Stil mit Angriffsnamen und Zitaten. Passe Charakter, Spezialangriff und Spruch an.
+Erzeugt ein spannungsgeladenes Modemagazin-Cover in einer überfüllten Tokioter U-Bahn mit Direktblitz. Passe Szene, Kleid und Accessoires an dein Konzept an.
 
 ```text
-Super Robot Wars dynamic battle cut-in production scene featuring anime character [Marieshe Fold]. Dynamic mecha anime combat cutscene style, intense dynamic angle, dramatic action pose surrounded by energy aura and particle sparks. On-screen battle HUD graphics and cut-in typography: Special move title banner displaying "[Friday Crash]", quote text displaying "[Friday is not a holiday]", and character nameplate "[Marieshe Fold]". Vibrant cinematic anime lighting, bold cel-shaded outlines, dramatic perspective, and speed lines.
+A vertical fashion editorial photograph set in [the interior of a crowded Tokyo subway carriage at late night], capturing a raw sense of crowding, heat, and urban claustrophobia in a harsh direct-flash paparazzi documentary style.
+
+Subject: A Korean fashion model squeezed tightly between unfamiliar commuters, wearing [a deep champagne satin halter-neck dress] with a dramatic neckline and [luxurious gold jewelry]. Her expression conveys unease, shock, awkwardness, and emotional tension, with damp strands of hair clinging to her face, glossy slightly parted lips, and realistic skin texture.
+
+Surroundings: Sweating commuters in dark formal suits pressed uncomfortably close against her.
+
+Camera & Lighting: Handheld snapshot framing with slight motion blur and documentary immediacy. Harsh direct on-camera flash highlights against deep, heavy shadow falloff, accompanied by gritty high-ISO film grain.
+
+Environment & Style: Authentic reflections along stainless steel handrails and train windows. Japanese high-fashion editorial magazine cover aesthetic, layered with bold, oversized hot pink and white Japanese typographic titles inspired by Vogue Japan.
 ```
 
-**Kategorie:** [Spiel-Assets](https://www.gptimagehub.com/de/library/category/game-asset) · **Empfohlenes Modell:** Nano Banana Pro · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**Kategorie:** [Porträt & Fotografie](https://www.gptimagehub.com/de/library/category/portrait-photography) · **Empfohlenes Modell:** GPT Image 2 · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/anime-mecha-battle-attack-cut-in)**
+**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/tokyo-subway-flash-fashion-editorial)**
 
 ### 7. Dewy-Skin Beauty-Porträt mit Kamille
 
@@ -490,19 +508,19 @@ A whimsical studio portrait of [3 full-body chickens] standing side by side agai
 
 **[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/trio-of-expressive-floral-chickens)**
 
-### 27. Konzeptgrafik für Spielfiguren-Fähigkeiten
+### 27. Neon-Multi-Panel-Mode-Collage
 
-<a href="https://www.gptimagehub.com/de/library/fantasy-game-character-skill-concept-art"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-15930-f8f3bfb73f.webp" width="480" alt="Konzeptgrafik für Spielfiguren-Fähigkeiten"></a>
+<a href="https://www.gptimagehub.com/de/library/neon-multi-panel-fashion-reel-collage"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-20196-e2bc794f0d.webp" width="480" alt="Neon-Multi-Panel-Mode-Collage"></a>
 
-Erstellt ein Konzeptblatt zur Darstellung von Kampfeffekten und Fähigkeiten. Passe den Charakternamen und die magischen Effekte flexibel an dein Spieldesign an.
+Erzeugt eine dynamische fünfteilige vertikale Mode-Collage derselben Person mit unterschiedlichen Looks vor Neonhintergründen. Passe Person, Outfits oder Farbpalette individuell an.
 
 ```text
-Game auxiliary concept art sheet for [Yu Ji], featuring visual skill effects: [sword dance whirlwind control skill with glowing corn poppy flower petals swirling dynamically around]. Multiple action poses, dynamic VFX breakdown, game UI auxiliary settings display, cinematic lighting, stylized fantasy video game concept art style.
+Vertical five-panel portrait collage of [the same young beautiful woman], close-up face focused in every panel, stacked in a rounded vertical layout. Each panel showcases a different [outfit and hairstyle] set against [neon solid backgrounds (hot pink, bright red, lime green, yellow, electric blue)]. Edgy studio lighting, strong contrast, streetwear editorial aesthetic styled for a social media reel.
 ```
 
-**Kategorie:** [Concept Art](https://www.gptimagehub.com/de/library/category/concept-art) · **Empfohlenes Modell:** Seedream 5.0 · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**Kategorie:** [Social Media](https://www.gptimagehub.com/de/library/category/social-media) · **Empfohlenes Modell:** GPT Image 2.5 · <sub>Grundlage: eine Open-Source-Sammlung (MIT), siehe <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/fantasy-game-character-skill-concept-art)**
+**[▶ Diesen Prompt auf GPT Image Hub ausprobieren](https://www.gptimagehub.com/de/library/neon-multi-panel-fashion-reel-collage)**
 
 ### 28. Kriegerin auf brennendem Schlachtfeld
 

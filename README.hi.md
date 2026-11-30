@@ -83,19 +83,29 @@ Vertical smartphone photograph of a smiling young adult Japanese woman standing 
 
 **[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/bento-shop-handwritten-sign-portrait)**
 
-### 3. मरीन सैनिक का POV एक्शन शॉट
+### 3. रात में ट्रेन स्टेशन का स्ट्रीट पोर्ट्रेट
 
-<a href="https://www.gptimagehub.com/hi/library/marine-soldier-pov-action-shot"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25371-e0ff6b3705.webp" width="480" alt="मरीन सैनिक का POV एक्शन शॉट"></a>
+<a href="https://www.gptimagehub.com/hi/library/night-train-station-commuter-portrait"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25042-7983f7db03.webp" width="480" alt="रात में ट्रेन स्टेशन का स्ट्रीट पोर्ट्रेट"></a>
 
-एक मरीन सैनिक के नज़रिए से एक एनीमे पात्र का यथार्थवादी स्मार्टफ़ोन POV फ़ोटो बनाता है। पात्र और दृश्य बदलकर नए मुकाबले बनाएं।
+रात में टोक्यो ट्रेन स्टेशन के प्लेटफॉर्म पर 35mm का सिनेमाई पोर्ट्रेट बनाएं। कोष्ठक में दिए गए विवरण बदलकर रूप, पोशाक और स्टेशन का माहौल आसानी से बदलें।
 
 ```text
-A realistic first-person POV photo taken with an iPhone 16 Pro rear camera from the perspective of an ordinary Marine soldier, facing [Nami] from ONE PIECE as she performs a skill in [the scene]. Live-action real-world aesthetic, not 2D or anime style. Dynamic handheld framing, natural lighting, authentic smartphone photography quality.
+Subject: [A young Japanese woman in her early 20s with a blunt black bob and thin see-through bangs, wearing natural Japanese makeup with soft semi-matte skin, delicate tear bags, subtle eyeliner, calm brown eyeshadow, and matte rose-beige lips]. She is walking forward [on the way home after work] while looking back over her shoulder toward the camera with a poised yet slightly tired expression.
+
+Clothing: [Black sleeveless knit top, airy black flared skirt, and a delicate black shoulder bag].
+
+Setting: [A night scene at a Tokyo JR-style train station platform, featuring a Yamanote Line-style train with a green stripe, bilingual Japanese and English station signs, yellow 'Exit' signs, digital arrival boards, yellow tactile paving, and commuters heading home].
+
+Lighting: Rows of overhead fluorescent platform lights with a cinematic dark tone, cast in subtle amber and cool green station hues, softly illuminating her face.
+
+Composition & Camera: Vertical snapshot, 35mm lens, framed from the waist up with the subject slightly left of center. Sharp focus on the face with shallow depth of field, while passing commuters and the train show natural motion blur. Natural handheld perspective.
+
+Style & Texture: Realistic editorial portrait photography, authentic skin texture with visible pores, subtle film grain, emotional and quiet urban night atmosphere.
 ```
 
-**श्रेणी:** [सिनेमैटिक](https://www.gptimagehub.com/hi/library/category/cinematic) · **सुझाया गया मॉडल:** Seedream 5.0 · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**श्रेणी:** [पोर्ट्रेट और फ़ोटोग्राफ़ी](https://www.gptimagehub.com/hi/library/category/portrait-photography) · **सुझाया गया मॉडल:** Nano Banana 2 · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/marine-soldier-pov-action-shot)**
+**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/night-train-station-commuter-portrait)**
 
 ### 4. हस्तलिखित अध्ययन नोट्स
 
@@ -125,19 +135,27 @@ A character promotional key visual poster titled "[Character Name]", in a vertic
 
 **[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/double-exposure-ink-character-poster)**
 
-### 6. एनीमे मेका अटैक कट-इन दृश्य
+### 6. टोक्यो सबवे फ़्लैश फ़ैशन संपादकीय
 
-<a href="https://www.gptimagehub.com/hi/library/anime-mecha-battle-attack-cut-in"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-mm-1321-245f2ed7fa.webp" width="480" alt="एनीमे मेका अटैक कट-इन दृश्य"></a>
+<a href="https://www.gptimagehub.com/hi/library/tokyo-subway-flash-fashion-editorial"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-24923-26b02976ca.webp" width="480" alt="टोक्यो सबवे फ़्लैश फ़ैशन संपादकीय"></a>
 
-सुपर रोबोट वॉर्स शैली का डायनामिक मुकाबला दृश्य बनाता है जिसमें विशेष हमले का नाम और संवाद शामिल हैं। पात्र, चाल और संवाद को अपनी पसंद अनुसार बदलें।
+सीधे फ़्लैश फ़ोटोग्राफ़ी का उपयोग करके टोक्यो की भीड़भाड़ वाली ट्रेन में तनावपूर्ण फ़ैशन पत्रिका कवर बनाता है। अपनी पसंद अनुसार दृश्य, पोशाक और आभूषण बदलें।
 
 ```text
-Super Robot Wars dynamic battle cut-in production scene featuring anime character [Marieshe Fold]. Dynamic mecha anime combat cutscene style, intense dynamic angle, dramatic action pose surrounded by energy aura and particle sparks. On-screen battle HUD graphics and cut-in typography: Special move title banner displaying "[Friday Crash]", quote text displaying "[Friday is not a holiday]", and character nameplate "[Marieshe Fold]". Vibrant cinematic anime lighting, bold cel-shaded outlines, dramatic perspective, and speed lines.
+A vertical fashion editorial photograph set in [the interior of a crowded Tokyo subway carriage at late night], capturing a raw sense of crowding, heat, and urban claustrophobia in a harsh direct-flash paparazzi documentary style.
+
+Subject: A Korean fashion model squeezed tightly between unfamiliar commuters, wearing [a deep champagne satin halter-neck dress] with a dramatic neckline and [luxurious gold jewelry]. Her expression conveys unease, shock, awkwardness, and emotional tension, with damp strands of hair clinging to her face, glossy slightly parted lips, and realistic skin texture.
+
+Surroundings: Sweating commuters in dark formal suits pressed uncomfortably close against her.
+
+Camera & Lighting: Handheld snapshot framing with slight motion blur and documentary immediacy. Harsh direct on-camera flash highlights against deep, heavy shadow falloff, accompanied by gritty high-ISO film grain.
+
+Environment & Style: Authentic reflections along stainless steel handrails and train windows. Japanese high-fashion editorial magazine cover aesthetic, layered with bold, oversized hot pink and white Japanese typographic titles inspired by Vogue Japan.
 ```
 
-**श्रेणी:** [गेम एसेट](https://www.gptimagehub.com/hi/library/category/game-asset) · **सुझाया गया मॉडल:** Nano Banana Pro · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**श्रेणी:** [पोर्ट्रेट और फ़ोटोग्राफ़ी](https://www.gptimagehub.com/hi/library/category/portrait-photography) · **सुझाया गया मॉडल:** GPT Image 2 · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/anime-mecha-battle-attack-cut-in)**
+**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/tokyo-subway-flash-fashion-editorial)**
 
 ### 7. चमकदार त्वचा और कैमोमाइल ब्यूटी पोर्ट्रेट
 
@@ -490,19 +508,19 @@ A whimsical studio portrait of [3 full-body chickens] standing side by side agai
 
 **[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/trio-of-expressive-floral-chickens)**
 
-### 27. गेम कैरेक्टर स्किल कॉन्सेप्ट आर्ट
+### 27. नियॉन मल्टी-पैनल फैशन कोलाज
 
-<a href="https://www.gptimagehub.com/hi/library/fantasy-game-character-skill-concept-art"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-15930-f8f3bfb73f.webp" width="480" alt="गेम कैरेक्टर स्किल कॉन्सेप्ट आर्ट"></a>
+<a href="https://www.gptimagehub.com/hi/library/neon-multi-panel-fashion-reel-collage"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-20196-e2bc794f0d.webp" width="480" alt="नियॉन मल्टी-पैनल फैशन कोलाज"></a>
 
-एक गेम कॉन्सेप्ट शीट बनाता है जो पात्र के कौशल प्रभाव और युद्ध दृश्यों को दर्शाती है। अपने अनुसार पात्र का नाम और प्रभाव बदलें।
+एक ही विषय के अलग-अलग लुक्स और नियॉन बैकग्राउंड के साथ पांच-पैनल वाला वर्टिकल फैशन कोलाज बनाता है। अपनी पसंद के अनुसार विषय, पहनावे या रंगों को बदलें।
 
 ```text
-Game auxiliary concept art sheet for [Yu Ji], featuring visual skill effects: [sword dance whirlwind control skill with glowing corn poppy flower petals swirling dynamically around]. Multiple action poses, dynamic VFX breakdown, game UI auxiliary settings display, cinematic lighting, stylized fantasy video game concept art style.
+Vertical five-panel portrait collage of [the same young beautiful woman], close-up face focused in every panel, stacked in a rounded vertical layout. Each panel showcases a different [outfit and hairstyle] set against [neon solid backgrounds (hot pink, bright red, lime green, yellow, electric blue)]. Edgy studio lighting, strong contrast, streetwear editorial aesthetic styled for a social media reel.
 ```
 
-**श्रेणी:** [कॉन्सेप्ट आर्ट](https://www.gptimagehub.com/hi/library/category/concept-art) · **सुझाया गया मॉडल:** Seedream 5.0 · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**श्रेणी:** [सोशल मीडिया](https://www.gptimagehub.com/hi/library/category/social-media) · **सुझाया गया मॉडल:** GPT Image 2.5 · <sub>एक ओपन-सोर्स संग्रह पर आधारित (MIT), देखें <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/fantasy-game-character-skill-concept-art)**
+**[▶ इस प्रॉम्प्ट को GPT Image Hub पर आज़माएँ](https://www.gptimagehub.com/hi/library/neon-multi-panel-fashion-reel-collage)**
 
 ### 28. धधकते युद्ध के मैदान में योद्धा वीरांगना
 

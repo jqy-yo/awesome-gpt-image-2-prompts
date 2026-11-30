@@ -83,19 +83,29 @@ Vertical smartphone photograph of a smiling young adult Japanese woman standing 
 
 **[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/bento-shop-handwritten-sign-portrait)**
 
-### 3. 해군 병사 1인칭 POV 액션 샷
+### 3. 밤 기차역 퇴근길 스냅 포트레이트
 
-<a href="https://www.gptimagehub.com/ko/library/marine-soldier-pov-action-shot"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25371-e0ff6b3705.webp" width="480" alt="해군 병사 1인칭 POV 액션 샷"></a>
+<a href="https://www.gptimagehub.com/ko/library/night-train-station-commuter-portrait"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25042-7983f7db03.webp" width="480" alt="밤 기차역 퇴근길 스냅 포트레이트"></a>
 
-애니메이션 캐릭터를 마주한 해군 병사 시점의 현실적인 스마트폰 POV 사진을 생성합니다. 캐릭터와 배경을 변경해 연출해 보세요.
+도쿄 밤 기차역 플랫폼에서 감성적이고 영화 같은 35mm 스트리트 스냅 인물 사진을 생성합니다. 괄호 속 인물 외모, 의상, 역 배경을 자유롭게 수정해 보세요.
 
 ```text
-A realistic first-person POV photo taken with an iPhone 16 Pro rear camera from the perspective of an ordinary Marine soldier, facing [Nami] from ONE PIECE as she performs a skill in [the scene]. Live-action real-world aesthetic, not 2D or anime style. Dynamic handheld framing, natural lighting, authentic smartphone photography quality.
+Subject: [A young Japanese woman in her early 20s with a blunt black bob and thin see-through bangs, wearing natural Japanese makeup with soft semi-matte skin, delicate tear bags, subtle eyeliner, calm brown eyeshadow, and matte rose-beige lips]. She is walking forward [on the way home after work] while looking back over her shoulder toward the camera with a poised yet slightly tired expression.
+
+Clothing: [Black sleeveless knit top, airy black flared skirt, and a delicate black shoulder bag].
+
+Setting: [A night scene at a Tokyo JR-style train station platform, featuring a Yamanote Line-style train with a green stripe, bilingual Japanese and English station signs, yellow 'Exit' signs, digital arrival boards, yellow tactile paving, and commuters heading home].
+
+Lighting: Rows of overhead fluorescent platform lights with a cinematic dark tone, cast in subtle amber and cool green station hues, softly illuminating her face.
+
+Composition & Camera: Vertical snapshot, 35mm lens, framed from the waist up with the subject slightly left of center. Sharp focus on the face with shallow depth of field, while passing commuters and the train show natural motion blur. Natural handheld perspective.
+
+Style & Texture: Realistic editorial portrait photography, authentic skin texture with visible pores, subtle film grain, emotional and quiet urban night atmosphere.
 ```
 
-**카테고리:** [시네마틱](https://www.gptimagehub.com/ko/library/category/cinematic) · **추천 모델:** Seedream 5.0 · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
+**카테고리:** [인물·사진](https://www.gptimagehub.com/ko/library/category/portrait-photography) · **추천 모델:** Nano Banana 2 · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
 
-**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/marine-soldier-pov-action-shot)**
+**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/night-train-station-commuter-portrait)**
 
 ### 4. 손글씨 학생 학습 노트
 
@@ -125,19 +135,27 @@ A character promotional key visual poster titled "[Character Name]", in a vertic
 
 **[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/double-exposure-ink-character-poster)**
 
-### 6. 슈퍼로봇대전 스타일 필살기 컷인
+### 6. 도쿄 지하철 플래시 패션 화보
 
-<a href="https://www.gptimagehub.com/ko/library/anime-mecha-battle-attack-cut-in"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-mm-1321-245f2ed7fa.webp" width="480" alt="슈퍼로봇대전 스타일 필살기 컷인"></a>
+<a href="https://www.gptimagehub.com/ko/library/tokyo-subway-flash-fashion-editorial"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-24923-26b02976ca.webp" width="480" alt="도쿄 지하철 플래시 패션 화보"></a>
 
-기술명과 전투 대사가 포함된 슈퍼로봇대전 스타일 전투 컷인을 생성합니다. 캐릭터 이름, 필살기, 대사를 변경하여 독창적인 연출을 만들어보세요.
+붐비는 도쿄 지하철 안에서 직광 플래시 기법으로 촬영된 긴장감 넘치는 패션 매거진 커버를 생성합니다. 장소, 드레스 디자인, 액세서리를 자유롭게 변경해 보세요.
 
 ```text
-Super Robot Wars dynamic battle cut-in production scene featuring anime character [Marieshe Fold]. Dynamic mecha anime combat cutscene style, intense dynamic angle, dramatic action pose surrounded by energy aura and particle sparks. On-screen battle HUD graphics and cut-in typography: Special move title banner displaying "[Friday Crash]", quote text displaying "[Friday is not a holiday]", and character nameplate "[Marieshe Fold]". Vibrant cinematic anime lighting, bold cel-shaded outlines, dramatic perspective, and speed lines.
+A vertical fashion editorial photograph set in [the interior of a crowded Tokyo subway carriage at late night], capturing a raw sense of crowding, heat, and urban claustrophobia in a harsh direct-flash paparazzi documentary style.
+
+Subject: A Korean fashion model squeezed tightly between unfamiliar commuters, wearing [a deep champagne satin halter-neck dress] with a dramatic neckline and [luxurious gold jewelry]. Her expression conveys unease, shock, awkwardness, and emotional tension, with damp strands of hair clinging to her face, glossy slightly parted lips, and realistic skin texture.
+
+Surroundings: Sweating commuters in dark formal suits pressed uncomfortably close against her.
+
+Camera & Lighting: Handheld snapshot framing with slight motion blur and documentary immediacy. Harsh direct on-camera flash highlights against deep, heavy shadow falloff, accompanied by gritty high-ISO film grain.
+
+Environment & Style: Authentic reflections along stainless steel handrails and train windows. Japanese high-fashion editorial magazine cover aesthetic, layered with bold, oversized hot pink and white Japanese typographic titles inspired by Vogue Japan.
 ```
 
-**카테고리:** [게임 에셋](https://www.gptimagehub.com/ko/library/category/game-asset) · **추천 모델:** Nano Banana Pro · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
+**카테고리:** [인물·사진](https://www.gptimagehub.com/ko/library/category/portrait-photography) · **추천 모델:** GPT Image 2 · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
 
-**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/anime-mecha-battle-attack-cut-in)**
+**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/tokyo-subway-flash-fashion-editorial)**
 
 ### 7. 물광 피부와 카모마일 뷰티 인물 사진
 
@@ -490,19 +508,19 @@ A whimsical studio portrait of [3 full-body chickens] standing side by side agai
 
 **[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/trio-of-expressive-floral-chickens)**
 
-### 27. 판타지 게임 캐릭터 스킬 콘셉트 아트
+### 27. 네온 멀티 패널 패션 릴스 콜라주
 
-<a href="https://www.gptimagehub.com/ko/library/fantasy-game-character-skill-concept-art"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-15930-f8f3bfb73f.webp" width="480" alt="판타지 게임 캐릭터 스킬 콘셉트 아트"></a>
+<a href="https://www.gptimagehub.com/ko/library/neon-multi-panel-fashion-reel-collage"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-20196-e2bc794f0d.webp" width="480" alt="네온 멀티 패널 패션 릴스 콜라주"></a>
 
-캐릭터의 스킬 효과와 전투 비주얼을 보여주는 게임 콘셉트 시트를 생성합니다. 캐릭터 이름과 고유한 마법 및 무기 이펙트를 변경해 활용해 보세요.
+생생한 네온 배경 속에서 다양한 스타일링을 선보이는 동일 인물의 5분할 세로 패션 콜라주를 생성합니다. 인물, 의상, 네온 색상 팔레트를 자유롭게 변경해 보세요.
 
 ```text
-Game auxiliary concept art sheet for [Yu Ji], featuring visual skill effects: [sword dance whirlwind control skill with glowing corn poppy flower petals swirling dynamically around]. Multiple action poses, dynamic VFX breakdown, game UI auxiliary settings display, cinematic lighting, stylized fantasy video game concept art style.
+Vertical five-panel portrait collage of [the same young beautiful woman], close-up face focused in every panel, stacked in a rounded vertical layout. Each panel showcases a different [outfit and hairstyle] set against [neon solid backgrounds (hot pink, bright red, lime green, yellow, electric blue)]. Edgy studio lighting, strong contrast, streetwear editorial aesthetic styled for a social media reel.
 ```
 
-**카테고리:** [콘셉트 아트](https://www.gptimagehub.com/ko/library/category/concept-art) · **추천 모델:** Seedream 5.0 · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
+**카테고리:** [소셜 미디어](https://www.gptimagehub.com/ko/library/category/social-media) · **추천 모델:** GPT Image 2.5 · <sub>오픈소스 컬렉션 기반 (MIT), <a href="LICENSES/NOTICE.md">LICENSES</a> 참고</sub>
 
-**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/fantasy-game-character-skill-concept-art)**
+**[▶ GPT Image Hub에서 이 프롬프트 사용해 보기](https://www.gptimagehub.com/ko/library/neon-multi-panel-fashion-reel-collage)**
 
 ### 28. 불타는 전장의 여성 전사
 

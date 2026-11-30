@@ -59,13 +59,13 @@ if (ossFeatured.some(row => !row)) throw new Error("Featured open-source prompt 
 // category, text-only (no reference photo needed), leaving out characters from other people's IP, children and
 // suggestive outfits, with the broadest subjects first.
 const POPULAR_SLUGS = [
-  "miniature-3d-travel-poster-diorama", "bento-shop-handwritten-sign-portrait", "marine-soldier-pov-action-shot", "handwritten-student-study-notes",
-  "double-exposure-ink-character-poster", "anime-mecha-battle-attack-cut-in", "dewy-glass-skin-chamomile-portrait", "kawaii-toy-brick-moon-diorama",
+  "miniature-3d-travel-poster-diorama", "bento-shop-handwritten-sign-portrait", "night-train-station-commuter-portrait", "handwritten-student-study-notes",
+  "double-exposure-ink-character-poster", "tokyo-subway-flash-fashion-editorial", "dewy-glass-skin-chamomile-portrait", "kawaii-toy-brick-moon-diorama",
   "museum-artifact-breakdown-infographic", "moe-anime-character-pose-template", "resort-wear-jumpsuit-fashion-poster", "glowing-paper-origami-pop-up-book",
   "five-headed-candy-couture-surreal-doll", "historical-double-exposure-battle-poster", "wet-track-formula-racing-action", "chinese-mobile-e-commerce-app-interface",
   "smug-anime-girl-making-peace-sign", "workbench-banner-with-motivational-slogan", "tiny-travelers-sheltering-under-everyday-object", "skincare-product-flat-lay-with-splash",
   "pixel-art-rpg-item-grid", "digital-creator-mirror-selfie-collage-poster", "grim-dark-fantasy-cliffside-outpost", "japanese-mystery-game-website-ui-mockup",
-  "anime-girl-on-garden-bench", "trio-of-expressive-floral-chickens", "fantasy-game-character-skill-concept-art", "warrior-woman-on-burning-battlefield",
+  "anime-girl-on-garden-bench", "trio-of-expressive-floral-chickens", "neon-multi-panel-fashion-reel-collage", "warrior-woman-on-burning-battlefield",
   "ai-vibe-coding-history-infographic", "luxury-vitamin-c-serum-product-shoot",
 ];
 const popular = POPULAR_SLUGS.map(slug => ossRows.find(row => row.slug === slug));

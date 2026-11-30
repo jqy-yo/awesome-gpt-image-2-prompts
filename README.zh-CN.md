@@ -83,19 +83,29 @@ GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for
 
 **[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/bento-shop-handwritten-sign-portrait)**
 
-### 3. 海军士兵第一人称视角动作特写
+### 3. 夜间电车站台通勤人像
 
-<a href="https://www.gptimagehub.com/zh-CN/library/marine-soldier-pov-action-shot"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25371-e0ff6b3705.webp" width="480" alt="海军士兵第一人称视角动作特写"></a>
+<a href="https://www.gptimagehub.com/zh-CN/library/night-train-station-commuter-portrait"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-25042-7983f7db03.webp" width="480" alt="夜间电车站台通勤人像"></a>
 
-生成海军士兵对抗动漫角色的写实智能手机第一人称视角照片。可自由更换角色与场景以呈现不同对决。
+生成一张东京夜间电车站台上充满电影感的情绪街拍人像。括号内的发型、穿着及车站细节均可自由替换。
 
 ```text
-从一名普通海军士兵的第一人称POV视角用iPhone 16 Pro后置摄像头拍摄的写实照片，在[场景]中面对正在施展技能的《海贼王》中的[娜美]。现实世界真人实拍质感，非2D或动漫风格。动态手持构图，自然光线，真实的智能手机摄影风格。
+主体：[一位二十岁出头的年轻日本女性，齐发尾黑色波波头配空气刘海，化着自然的日系妆容，柔和的半哑光肌肤、细致的卧蚕、精致眼线、沉稳棕色眼影和哑光玫瑰米色唇膏]。她在[下班回家的路上]一边向前走一边回头看向镜头，神情端庄中带着一丝淡淡的倦意。
+
+服装：[黑色无袖针织上衣、飘逸的黑色喇叭裙，搭配精致的黑色单肩包]。
+
+场景：[东京JR风格的夜间车站站台，停靠着带绿色线条的山手线风格列车，黑底白字的日英文站牌，黄色“出口”标识，电子到站牌，黄色盲道，以及匆匆回家的通勤人群]。
+
+光影：站台上一排排荧光灯营造出略带暗调的电影氛围，交织着微弱的琥珀色与清冷的夜间车站绿调，柔和照亮她的面部。
+
+构图与相机：竖构图，35毫米镜头街头抓拍视角，齐腰中景景别，人物略偏左居中。面部焦点清晰，浅景深，背景中的人群和列车带有自然的动态模糊。手持自然视角。
+
+质感与风格：写实杂志写真摄影风格，真实的皮肤纹理与毛孔细节，细腻的胶片颗粒感，静谧而充满情绪感的都市夜色。
 ```
 
-**分类:** [电影感画面](https://www.gptimagehub.com/zh-CN/library/category/cinematic) · **推荐模型:** Seedream 5.0 · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**分类:** [人像摄影](https://www.gptimagehub.com/zh-CN/library/category/portrait-photography) · **推荐模型:** Nano Banana 2 · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/marine-soldier-pov-action-shot)**
+**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/night-train-station-commuter-portrait)**
 
 ### 4. 手写风学生复习笔记
 
@@ -125,19 +135,27 @@ GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for
 
 **[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/double-exposure-ink-character-poster)**
 
-### 6. 机战风动态必杀技战斗特写
+### 6. 东京地铁闪光灯时尚大片
 
-<a href="https://www.gptimagehub.com/zh-CN/library/anime-mecha-battle-attack-cut-in"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-mm-1321-245f2ed7fa.webp" width="480" alt="机战风动态必杀技战斗特写"></a>
+<a href="https://www.gptimagehub.com/zh-CN/library/tokyo-subway-flash-fashion-editorial"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-24923-26b02976ca.webp" width="480" alt="东京地铁闪光灯时尚大片"></a>
 
-生成带有招式名称和战斗台词的超级机器人大战风格过场特写。可自定义角色名、必杀技及专属名言，设计独特的战术演出。
+生成在拥挤的东京地铁中拍摄的高张力直打闪光灯时尚杂志封面。可自定义场景、裙装款式及配饰以切换大片风格。
 
 ```text
-超级机器人大战风格的动态战斗特写演出场景，主角为动漫角色 [Marieshe Fold]。机战动画战斗过场风格，极具冲击力的动态视角，伴有能量气场与粒子火花的戏剧性动作姿态。画面包含战斗HUD图形与特写文字排版：必杀技标题横幅显示“[Friday Crash]”，台词横幅显示“[Friday is not a holiday]”，角色铭牌标注“[Marieshe Fold]”。鲜明的动画光影，利落的赛璐珞轮廓，强烈的透视感与速度线。
+一张竖画幅高级时尚大片摄影，场景设定在[深夜拥挤的东京地铁车厢内]，运用强烈的直打闪光灯狗仔纪实风格，展现出拥挤、燥热与都市幽闭感。
+
+主体：一位被挤在陌生通勤乘客之间的韩国时尚女模，身穿带有夸张领口设计的[深香槟色缎面挂脖连衣裙]，佩戴[奢华的金色首饰]。她的神情流露出不安、惊愕、尴尬与紧绷的情绪，几缕湿发贴在脸颊，微张的双唇透着水润光泽，呈现细腻真实的皮肤纹理。
+
+环境人群：身着深色西装、满头是汗的上班族紧挨在四周，营造出强烈的压迫感。
+
+镜头与布光：手持快拍构图，带有轻微的动态模糊与现场抓拍的即时感。强烈的机顶直打闪光形成高光与深邃阴影的反差，伴有明显的高感光度（ISO）胶片颗粒。
+
+细节与风格：车厢内不锈钢扶手与车窗玻璃呈现逼真的反光。整体呈现日系高端时尚杂志封面美学，叠加受《Vogue Japan》启发的大号亮粉色与白色日文字体标题设计。
 ```
 
-**分类:** [游戏素材](https://www.gptimagehub.com/zh-CN/library/category/game-asset) · **推荐模型:** Nano Banana Pro · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**分类:** [人像摄影](https://www.gptimagehub.com/zh-CN/library/category/portrait-photography) · **推荐模型:** GPT Image 2 · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/anime-mecha-battle-attack-cut-in)**
+**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/tokyo-subway-flash-fashion-editorial)**
 
 ### 7. 水光琉璃肌洋甘菊肖像
 
@@ -490,19 +508,19 @@ GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for
 
 **[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/trio-of-expressive-floral-chickens)**
 
-### 27. 奇幻游戏角色技能概念设计
+### 27. 霓虹多格时尚短视频拼贴画
 
-<a href="https://www.gptimagehub.com/zh-CN/library/fantasy-game-character-skill-concept-art"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-15930-f8f3bfb73f.webp" width="480" alt="奇幻游戏角色技能概念设计"></a>
+<a href="https://www.gptimagehub.com/zh-CN/library/neon-multi-panel-fashion-reel-collage"><img src="https://cdn.gptimagehub.com/prompts/oss/ym-g2-20196-e2bc794f0d.webp" width="480" alt="霓虹多格时尚短视频拼贴画"></a>
 
-生成展示角色技能特效与战斗视觉的游戏概念图。可自由替换角色名称与专属武器魔法特效，以适配不同的游戏设定。
+生成同一主角在鲜明霓虹背景下展示多种造型的动态五格垂直时尚拼贴。可自定义人物、服饰搭配或霓虹配色。
 
 ```text
-[虞姬]的游戏辅助设定概念图，展示技能视觉特效：[剑舞旋风控制技能，伴随翻飞的虞美人花朵特效]。多角度动作姿态，动态特效拆解，游戏UI辅助设定展示，电影级光影，风格化奇幻游戏概念原画设计。
+垂直五格人像拼贴画，主角均为[同一位年轻美丽女性]，每个画框都聚焦于面部特写，采用圆角垂直堆叠布局。每个分格展示不同的[服装与发型]，搭配[纯色霓虹背景（亮粉色、鲜红色、荧光绿、黄色、亮蓝色）]。前卫的摄影棚灯光，强烈的明暗对比，具有社交媒体短视频风格的街头潮流大片质感。
 ```
 
-**分类:** [概念艺术](https://www.gptimagehub.com/zh-CN/library/category/concept-art) · **推荐模型:** Seedream 5.0 · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
+**分类:** [社交媒体](https://www.gptimagehub.com/zh-CN/library/category/social-media) · **推荐模型:** GPT Image 2.5 · <sub>基于开源合集（MIT），见 <a href="LICENSES/NOTICE.md">LICENSES</a></sub>
 
-**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/fantasy-game-character-skill-concept-art)**
+**[▶ 在 GPT Image Hub 上试试这个提示词](https://www.gptimagehub.com/zh-CN/library/neon-multi-panel-fashion-reel-collage)**
 
 ### 28. 烈焰战场上的女战士
 
