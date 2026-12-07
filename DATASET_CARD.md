@@ -33,7 +33,7 @@ This dataset is the attributed CC BY 4.0 subset of the GPT Image Hub library, wh
 
 带配图的提示词模板库：按分类看图，点击示例打开模板，直接改写和使用。
 
-[**Browse all 286 previews · 浏览全部配图模板**](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/README.md) · [**Open GPT Image Hub · 打开官网**](https://www.gptimagehub.com/) · [**20 generated examples · 新生成示例**](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/generated-examples.md)
+[**Browse all 286 previews · 浏览全部配图模板**](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/README.md) · [**Open GPT Image Hub · 打开官网**](https://www.gptimagehub.com/) · [**20 generated examples · 新生成示例**](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/generated-examples.md)
 
 ## Featured examples · 精选示例
 
@@ -56,20 +56,20 @@ These six examples were newly generated for GPT Image Hub with the built-in imag
 
 | Category · 分类 | Templates · 数量 |
 |---|---:|
-| [Portrait & Photography · 人像摄影](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/portrait-photography.md) | 49 |
-| [Poster & Illustration · 海报插画](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/poster-illustration.md) | 57 |
-| [UI / UX Design · 界面设计](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/ui-ux-design.md) | 30 |
-| [Logo & Branding · 品牌设计](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/logo-branding.md) | 6 |
-| [Product & E-commerce · 商品电商](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/product-ecommerce.md) | 37 |
-| [Character Design · 角色设计](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/character-design.md) | 6 |
-| [Game Assets · 游戏素材](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/game-asset.md) | 12 |
-| [Social Media · 社交媒体](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/social-media.md) | 22 |
-| [Infographics · 信息图](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/infographic.md) | 28 |
-| [Cinematic · 电影感画面](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/cinematic.md) | 4 |
-| [3D Render · 三维渲染](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/3d-render.md) | 2 |
-| [Anime & Manga · 动漫](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/anime-manga.md) | 21 |
-| [Concept Art · 概念艺术](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/concept-art.md) | 4 |
-| [Other · 其他](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/gallery/other.md) | 8 |
+| [Portrait & Photography · 人像摄影](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/portrait-photography.md) | 49 |
+| [Poster & Illustration · 海报插画](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/poster-illustration.md) | 57 |
+| [UI / UX Design · 界面设计](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/ui-ux-design.md) | 30 |
+| [Logo & Branding · 品牌设计](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/logo-branding.md) | 6 |
+| [Product & E-commerce · 商品电商](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/product-ecommerce.md) | 37 |
+| [Character Design · 角色设计](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/character-design.md) | 6 |
+| [Game Assets · 游戏素材](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/game-asset.md) | 12 |
+| [Social Media · 社交媒体](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/social-media.md) | 22 |
+| [Infographics · 信息图](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/infographic.md) | 28 |
+| [Cinematic · 电影感画面](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/cinematic.md) | 4 |
+| [3D Render · 三维渲染](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/3d-render.md) | 2 |
+| [Anime & Manga · 动漫](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/anime-manga.md) | 21 |
+| [Concept Art · 概念艺术](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/concept-art.md) | 4 |
+| [Other · 其他](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/gallery/other.md) | 8 |
 
 ## Dataset · 数据集
 
@@ -113,4 +113,4 @@ Generation requires a separate authenticated workflow and credits. Public discov
 
 ## Help review translations
 
-Native speakers of Japanese, Korean, German, French, Spanish, and Brazilian Portuguese can review the proposed copy in [translation-review](https://github.com/jqy-yo/gptimagehub-prompts/tree/main/translation-review). The drafts have received AI review and automated checks; native-speaker sign-off is still pending. See [CONTRIBUTING.md](https://github.com/jqy-yo/gptimagehub-prompts/blob/main/CONTRIBUTING.md).
+Native speakers of Japanese, Korean, German, French, Spanish, and Brazilian Portuguese can review the proposed copy in [translation-review](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/tree/main/translation-review). The drafts have received AI review and automated checks; native-speaker sign-off is still pending. See [CONTRIBUTING.md](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/blob/main/CONTRIBUTING.md).

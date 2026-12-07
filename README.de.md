@@ -2,7 +2,7 @@
 
 # 🚀 Awesome GPT Image 2 & Nano Banana Prompts
 
-[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/de) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/de) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#quellenangabe-und-lizenz) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/de) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/de) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#quellenangabe-und-lizenz) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/awesome-gpt-image-2-prompts?style=social)](https://github.com/jqy-yo/awesome-gpt-image-2-prompts)
 
 GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for GPT Image 2, Nano Banana and more.
 
@@ -629,7 +629,7 @@ Jeder Eintrag behält die Lizenz seiner Quelle. Verlinkte Bilder und Namen Dritt
 
 Ursprüngliche Autoren und Quell-URLs bleiben je Eintrag erhalten. GPT Image Hub ergänzt Ordnung, Korrekturen, Export-Metadaten und neu generierte Beispielbilder. Wer den Prompt-Text weiterverwendet, muss gemäß [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) die Quelle nennen und Änderungen kenntlich machen. Neu generierte Beispiele sind keine Werke der ursprünglichen Autoren.
 
-Für Korrekturen, eine geänderte Quellenangabe oder eine Entfernung bitte Slug und Originalquelle in einem [Issue](https://github.com/jqy-yo/gptimagehub-prompts/issues) oder über die [Kontaktseite der Website](https://www.gptimagehub.com/about) senden.
+Für Korrekturen, eine geänderte Quellenangabe oder eine Entfernung bitte Slug und Originalquelle in einem [Issue](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/issues) oder über die [Kontaktseite der Website](https://www.gptimagehub.com/about) senden.
 
 ## MCP-Zugang
 

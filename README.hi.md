@@ -2,7 +2,7 @@
 
 # 🚀 Awesome GPT Image 2 & Nano Banana Prompts
 
-[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/hi) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/hi) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#श्रेय-और-लाइसेंस) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/hi) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/hi) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#श्रेय-और-लाइसेंस) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/awesome-gpt-image-2-prompts?style=social)](https://github.com/jqy-yo/awesome-gpt-image-2-prompts)
 
 GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for GPT Image 2, Nano Banana and more.
 
@@ -629,7 +629,7 @@ print(len(prompts), prompts[0]["title"], prompts[0]["cover_image_url"])
 
 हर रिकॉर्ड में मूल लेखक और स्रोत URL सुरक्षित हैं। GPT Image Hub ने संयोजन, सुधार, एक्सपोर्ट मेटाडेटा और नई उदाहरण इमेज जोड़ी हैं। प्रॉम्प्ट टेक्स्ट दोबारा इस्तेमाल करने पर [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) के अनुसार श्रेय देना और बदलाव बताना ज़रूरी है। नए बनाए गए उदाहरण मूल लेखकों की कृति नहीं हैं।
 
-किसी टेम्पलेट में सुधार, श्रेय ठीक करने या उसे हटाने के लिए slug और मूल स्रोत के साथ [issue](https://github.com/jqy-yo/gptimagehub-prompts/issues) खोलें या [वेबसाइट के संपर्क पेज](https://www.gptimagehub.com/about) से संपर्क करें।
+किसी टेम्पलेट में सुधार, श्रेय ठीक करने या उसे हटाने के लिए slug और मूल स्रोत के साथ [issue](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/issues) खोलें या [वेबसाइट के संपर्क पेज](https://www.gptimagehub.com/about) से संपर्क करें।
 
 ## MCP एक्सेस
 

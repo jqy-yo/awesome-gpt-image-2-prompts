@@ -2,7 +2,7 @@
 
 # 🚀 Awesome GPT Image 2 & Nano Banana Prompts
 
-[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#attribution-and-license) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#attribution-and-license) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/awesome-gpt-image-2-prompts?style=social)](https://github.com/jqy-yo/awesome-gpt-image-2-prompts)
 
 GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for GPT Image 2, Nano Banana and more.
 
@@ -629,7 +629,7 @@ Each record keeps the license of its source. Linked images and third-party names
 
 Original authors and source URLs are retained per record. GPT Image Hub contributes organization, corrections, export metadata and newly generated illustrative previews. Reuse of the prompt text requires attribution and indication of changes under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Newly generated previews are not original-author works.
 
-To correct a template, fix attribution or ask for removal, send the slug and the original source in an [issue](https://github.com/jqy-yo/gptimagehub-prompts/issues) or through the [website contact page](https://www.gptimagehub.com/about).
+To correct a template, fix attribution or ask for removal, send the slug and the original source in an [issue](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/issues) or through the [website contact page](https://www.gptimagehub.com/about).
 
 ## MCP access
 

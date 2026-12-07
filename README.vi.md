@@ -2,7 +2,7 @@
 
 # 🚀 Awesome GPT Image 2 & Nano Banana Prompts
 
-[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/vi) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/vi) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#ghi-nguồn-và-giấy-phép) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/vi) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/vi) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#ghi-nguồn-và-giấy-phép) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/awesome-gpt-image-2-prompts?style=social)](https://github.com/jqy-yo/awesome-gpt-image-2-prompts)
 
 GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for GPT Image 2, Nano Banana and more.
 
@@ -629,7 +629,7 @@ Mỗi bản ghi giữ giấy phép của nguồn. Ảnh được liên kết và
 
 Tác giả gốc và URL nguồn được giữ lại trong từng bản ghi. GPT Image Hub bổ sung việc sắp xếp, chỉnh sửa, siêu dữ liệu xuất và ảnh ví dụ mới tạo. Khi dùng lại nội dung prompt, cần ghi nguồn và nêu rõ thay đổi theo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Ảnh ví dụ mới tạo không phải tác phẩm của tác giả gốc.
 
-Để sửa mẫu, chỉnh ghi nguồn hoặc yêu cầu gỡ bỏ, hãy gửi slug và nguồn gốc qua [issue](https://github.com/jqy-yo/gptimagehub-prompts/issues) hoặc [trang liên hệ của website](https://www.gptimagehub.com/about).
+Để sửa mẫu, chỉnh ghi nguồn hoặc yêu cầu gỡ bỏ, hãy gửi slug và nguồn gốc qua [issue](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/issues) hoặc [trang liên hệ của website](https://www.gptimagehub.com/about).
 
 ## Truy cập MCP
 

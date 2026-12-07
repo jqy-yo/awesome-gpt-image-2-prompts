@@ -2,7 +2,7 @@
 
 # 🚀 Awesome GPT Image 2 & Nano Banana Prompts
 
-[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/zh-CN) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/zh-CN) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#署名与许可) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/gptimagehub-prompts?style=social)](https://github.com/jqy-yo/gptimagehub-prompts)
+[![Prompts](https://img.shields.io/badge/prompts-29%2C767-orange)](https://www.gptimagehub.com/zh-CN) [![Languages](https://img.shields.io/badge/languages-18-blue)](https://www.gptimagehub.com/zh-CN) [![License](https://img.shields.io/badge/license-MIT%20%2F%20CC%20BY%204.0-green)](#署名与许可) [![GitHub stars](https://img.shields.io/github/stars/jqy-yo/awesome-gpt-image-2-prompts?style=social)](https://github.com/jqy-yo/awesome-gpt-image-2-prompts)
 
 GPT Image Hub is an open-source dataset of 30,000+ AI image prompt templates for GPT Image 2, Nano Banana and more.
 
@@ -629,7 +629,7 @@ print(len(prompts), prompts[0]["title"], prompts[0]["cover_image_url"])
 
 每条记录保留原作者和来源链接。GPT Image Hub 负责整理、更正、导出元数据并新生成示例图。再次使用提示词文本时，需要按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名并注明修改。新生成的示例图不是原作者作品。
 
-如需更正模板、署名或下架，请附上 slug 和原始来源，[提交 issue](https://github.com/jqy-yo/gptimagehub-prompts/issues) 或通过 [官网联系方式](https://www.gptimagehub.com/about) 联系维护者。
+如需更正模板、署名或下架，请附上 slug 和原始来源，[提交 issue](https://github.com/jqy-yo/awesome-gpt-image-2-prompts/issues) 或通过 [官网联系方式](https://www.gptimagehub.com/about) 联系维护者。
 
 ## MCP 接入
 
